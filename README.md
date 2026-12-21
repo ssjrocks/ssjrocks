@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @ssjrocks
+- 👋 Hi, I’m @ssjrocks A.K.A Spl1nt3r
 - 👀 I’m interested in anything nerdy
-- 🌱 I’m currently not learning much 
+  30 years into my anything-pc-related hobby, mostly fucking with everything from commodore 64's through all the x86's to the fever dream that is ai 
 
 - 📫 ssjrocks@gmail.com
 
