@@ -4,7 +4,7 @@
 - homelab'ing
 - radio adventures from local sniffing to bouncing conversations off the iss and downloading satelite images in real time.
 - 90's phone phreaking
-- my first footsteps onto the internet were through a 4 modem bundled connection.
+- my first footsteps onto the internet were through a 4 modem bundled connection in the mid 90's.
 - lots of super illegal shit along the way hahaha
 - 📫 ssjrocks@gmail.com
 
